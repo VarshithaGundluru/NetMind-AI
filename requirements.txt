@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langgraph
+chromadb
+faiss-cpu
+sentence-transformers
+python-dotenv
+pytest
+numpy
+pandas
